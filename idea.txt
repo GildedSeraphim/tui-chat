@@ -1,0 +1,9 @@
+if anyone is bored and wants a project I think that replacing discord with some tui shit written in C would be a fun and useful project
+I'm trying hard to avoid getting distracted in other projects
+so I just leave it as a suggestion lol
+udp socket with libopus + portaudio and voice chat is done
+very basic tcp socket for chat messages maybe using openssl for encryption if that's really needed
+and pipewire/X11 for screensharing compressed with any compression library over another udp socket
+or CGDisplayStream for macos
+I don't know how that works on windows
+I'm pretty sure that the kitty graphics protocol could be used to send images and stream videos
